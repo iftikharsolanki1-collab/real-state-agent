@@ -1,0 +1,1 @@
+REVOKE EXECUTE ON FUNCTION public.is_directory_admin() FROM PUBLIC, anon, authenticated;

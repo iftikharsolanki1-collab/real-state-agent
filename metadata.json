@@ -1,0 +1,6 @@
+{
+  "name": "Iqra Shine Hub",
+  "description": "Directory of Muslim-built software products, tools, and Islamic AI applications",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
